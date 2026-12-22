@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Questions | Quizora</title><meta name="description" content="Quizora — a static HTML and CSS online quiz website with sample quizzes, dashboard and leaderboard.">
+<link rel="icon" href="images/logo.svg"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/quiz.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body><header class="site-header"><div class="container nav-wrap">
+<a class="logo" href="index.html"><img src="images/logo.svg" alt="Quizora logo">Quiz<span>ora</span></a>
+<input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+<label class="menu-btn" for="menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></label>
+<nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="categories.html">Categories</a><a href="quizzes.html" class=active>Quizzes</a><a href="leaderboard.html">Leaderboard</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<div class="nav-actions"><label class="theme-switch"><input type="checkbox" class="theme-toggle" aria-label="Toggle dark theme"><span class="theme-label">Dark</span></label>
+<a class="btn btn-sm btn-ghost" href="login.html">Login</a><a class="btn btn-sm" href="register.html">Sign Up</a></div>
+</div></header>
+<main><section class="section" style="padding-top:44px"><div class="container" style="max-width:920px">
+<div class="quiz-topbar"><div><h1 style="font-size:1.6rem">HTML &amp; CSS Fundamentals</h1><p class="muted">Answer all 5 questions, then submit. Selected options highlight automatically.</p></div>
+<div class="timer" aria-label="Time remaining (static display)">⏱ 09:42</div></div>
+<p class="muted"><b>Progress:</b> question 3 of 5 reached (sample indicator)</p>
+<div class="progress-track" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"><div class="progress-fill"></div></div>
+<nav class="q-nav" aria-label="Question numbers">
+<a class="done" href="#q1">1</a><a class="done" href="#q2">2</a><a class="current" href="#q3">3</a><a href="#q4">4</a><a href="#q5">5</a></nav>
+<form action="result.html" method="get"><article class="question-card" id="q1"><span class="q-tag">Question 1 of 5 · 10 marks</span><h3>What does HTML stand for?</h3>
+<div class="options"><label class="option"><input type="radio" name="q1" value="1" required> A. HyperText Markup Language</label><label class="option"><input type="radio" name="q1" value="2"> B. HighText Machine Language</label><label class="option"><input type="radio" name="q1" value="3"> C. Hyperlink Text Mode Language</label><label class="option"><input type="radio" name="q1" value="4"> D. Home Tool Markup Language</label></div><div class="q-actions"><span></span><a class="btn btn-sm" href="#q2">Next →</a></div></article><article class="question-card" id="q2"><span class="q-tag">Question 2 of 5 · 10 marks</span><h3>Which CSS property changes the text colour of an element?</h3>
+<div class="options"><label class="option"><input type="radio" name="q2" value="1" required> A. font-style</label><label class="option"><input type="radio" name="q2" value="2"> B. color</label><label class="option"><input type="radio" name="q2" value="3"> C. text-align</label><label class="option"><input type="radio" name="q2" value="4"> D. background</label></div><div class="q-actions"><a class="btn btn-ghost btn-sm" href="#q1">← Previous</a><a class="btn btn-sm" href="#q3">Next →</a></div></article><article class="question-card" id="q3"><span class="q-tag">Question 3 of 5 · 10 marks</span><h3>Which HTML tag creates a hyperlink?</h3>
+<div class="options"><label class="option"><input type="radio" name="q3" value="1" required> A. &lt;link&gt;</label><label class="option"><input type="radio" name="q3" value="2"> B. &lt;href&gt;</label><label class="option"><input type="radio" name="q3" value="3"> C. &lt;a&gt;</label><label class="option"><input type="radio" name="q3" value="4"> D. &lt;url&gt;</label></div><div class="q-actions"><a class="btn btn-ghost btn-sm" href="#q2">← Previous</a><a class="btn btn-sm" href="#q4">Next →</a></div></article><article class="question-card" id="q4"><span class="q-tag">Question 4 of 5 · 10 marks</span><h3>In CSS, which layout system arranges items in rows AND columns?</h3>
+<div class="options"><label class="option"><input type="radio" name="q4" value="1" required> A. Flexbox</label><label class="option"><input type="radio" name="q4" value="2"> B. Float</label><label class="option"><input type="radio" name="q4" value="3"> C. Position</label><label class="option"><input type="radio" name="q4" value="4"> D. Grid</label></div><div class="q-actions"><a class="btn btn-ghost btn-sm" href="#q3">← Previous</a><a class="btn btn-sm" href="#q5">Next →</a></div></article><article class="question-card" id="q5"><span class="q-tag">Question 5 of 5 · 10 marks</span><h3>Which symbol selects an element by its id in CSS?</h3>
+<div class="options"><label class="option"><input type="radio" name="q5" value="1" required> A. . (dot)</label><label class="option"><input type="radio" name="q5" value="2"> B. # (hash)</label><label class="option"><input type="radio" name="q5" value="3"> C. * (star)</label><label class="option"><input type="radio" name="q5" value="4"> D. &gt; (greater-than)</label></div><div class="q-actions"><a class="btn btn-ghost btn-sm" href="#q4">← Previous</a><a class="btn btn-sm" href="#submit-box">Review &amp; Submit ↓</a></div></article>
+<div class="card" id="submit-box" style="text-align:center;scroll-margin-top:100px"><h2>Finished?</h2>
+<p class="muted" style="margin:10px 0 20px">Check your answers once more, then submit to see the sample result page.</p>
+<button class="btn btn-accent" type="submit">Submit Quiz ✓</button></div></form>
+</div></section></main><footer class="site-footer"><div class="container"><div class="footer-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><img src="images/logo.svg" alt="Quizora logo">Quiz<span>ora</span></a>
+<p style="margin-top:14px">Challenge your knowledge with fun, bite-sized quizzes across science, technology, history, sports and more. Static demo built with HTML &amp; CSS only.</p></div>
+<div><h4>Explore</h4><a href="index.html">Home</a><a href="categories.html">Categories</a><a href="quizzes.html">Quizzes</a><a href="leaderboard.html">Leaderboard</a></div>
+<div><h4>Account</h4><a href="login.html">Login</a><a href="register.html">Register</a><a href="dashboard.html">Dashboard</a><a href="admin.html">Admin</a></div>
+<div><h4>Company</h4><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="instructions.html">Quiz Instructions</a><a href="result.html">Sample Result</a></div>
+</div><div class="footer-bottom">© 2026 Quizora · Static frontend demo — sample data only, no accounts are really created.</div></div></footer></body></html>

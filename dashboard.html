@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Dashboard | Quizora</title><meta name="description" content="Quizora — a static HTML and CSS online quiz website with sample quizzes, dashboard and leaderboard.">
+<link rel="icon" href="images/logo.svg"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/quiz.css"><link rel="stylesheet" href="css/dashboard.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body><header class="site-header"><div class="container nav-wrap">
+<a class="logo" href="index.html"><img src="images/logo.svg" alt="Quizora logo">Quiz<span>ora</span></a>
+<input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+<label class="menu-btn" for="menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></label>
+<nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="categories.html">Categories</a><a href="quizzes.html">Quizzes</a><a href="leaderboard.html">Leaderboard</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<div class="nav-actions"><label class="theme-switch"><input type="checkbox" class="theme-toggle" aria-label="Toggle dark theme"><span class="theme-label">Dark</span></label>
+<a class="btn btn-sm btn-ghost" href="login.html">Login</a><a class="btn btn-sm" href="register.html">Sign Up</a></div>
+</div></header>
+<main><section class="section" style="padding-top:44px"><div class="container">
+<h1 class="page-title">My Dashboard</h1><p class="muted" style="margin-bottom:32px">Welcome back, Aditya — here is your sample progress at a glance.</p>
+<div class="dash-layout"><aside>
+<div class="panel profile-card"><div class="avatar">AP</div><h2>Aditya Patil</h2><p class="muted">@aditya_quiz · College student</p>
+<p style="margin:16px 0"><span class="badge badge-medium">🥈 Silver League</span> <span class="badge badge-cat">🔥 6-day streak</span></p>
+<div class="progress-track"><div class="progress-fill" style="width:72%"></div></div>
+<p class="muted" style="font-size:.9rem">1,440 / 2,000 XP to Gold League</p>
+<a class="btn btn-sm" href="quizzes.html" style="margin-top:18px">Play a Quiz</a></div>
+<div class="panel"><h2>🏆 Leaderboard Preview</h2>
+<div class="mini-row"><span class="rank">#1</span><div class="avatar" style="width:40px;height:40px;font-size:.9rem">SM</div><b>Sneha M.</b><span style="margin-left:auto">2,850 pts</span></div><div class="mini-row"><span class="rank">#2</span><div class="avatar" style="width:40px;height:40px;font-size:.9rem">RK</div><b>Rohan K.</b><span style="margin-left:auto">2,720 pts</span></div><div class="mini-row"><span class="rank">#3</span><div class="avatar" style="width:40px;height:40px;font-size:.9rem">AP</div><b>Aditya (You)</b><span style="margin-left:auto">2,640 pts</span></div>
+<p style="margin-top:14px"><a href="leaderboard.html"><b>View full leaderboard →</b></a></p></div></aside>
+<div><div class="stat-grid">
+<div class="stat-card"><div class="num">28</div><div class="lbl">Total Quizzes</div></div>
+<div class="stat-card"><div class="num">78%</div><div class="lbl">Average Score</div></div>
+<div class="stat-card"><div class="num">96%</div><div class="lbl">Highest Score</div></div></div>
+<div class="panel"><h2>📚 Quiz History</h2><div class="table-wrap" style="box-shadow:none"><table>
+<thead><tr><th>Quiz</th><th>Category</th><th>Score</th><th>Percent</th><th>Date</th></tr></thead><tbody><tr><td><b>HTML & CSS Fundamentals</b></td><td>Technology</td><td>4/5</td><td>80%</td><td>22 Dec 2026</td></tr><tr><td><b>Cricket Legends Quiz</b></td><td>Sports</td><td>9/10</td><td>90%</td><td>21 Dec 2026</td></tr><tr><td><b>World Capitals Challenge</b></td><td>Geography</td><td>11/15</td><td>73%</td><td>20 Dec 2026</td></tr><tr><td><b>Mental Maths Sprint</b></td><td>Mathematics</td><td>12/15</td><td>80%</td><td>18 Dec 2026</td></tr><tr><td><b>Ancient Civilizations</b></td><td>History</td><td>13/20</td><td>65%</td><td>15 Dec 2026</td></tr></tbody></table></div></div>
+<div class="panel"><h2>🕒 Recent Activities</h2><ul class="activity">
+<li><span class="dot"></span><div>Earned the <b>Silver Badge</b> in HTML &amp; CSS Fundamentals<time>Today, 2:41 PM</time></div></li>
+<li><span class="dot"></span><div>Moved up to <b>rank #7</b> on the weekly leaderboard<time>Today, 2:42 PM</time></div></li>
+<li><span class="dot"></span><div>Scored <b>90%</b> in Cricket Legends Quiz — a personal best in Sports<time>Yesterday, 7:15 PM</time></div></li>
+<li><span class="dot"></span><div>Completed a <b>6-day streak</b> 🔥<time>Yesterday, 7:16 PM</time></div></li></ul></div>
+<div class="panel"><h2>⭐ Recommended For You</h2><div class="grid-2"><article class="card quiz-card"><div><span class="badge badge-cat">Technology</span> <span class="badge badge-medium">Medium</span></div>
+<h3>Internet & Gadgets Trivia</h3><p class="muted">Test yourself with 12 hand-picked questions and see how you rank against other players.</p>
+<div class="quiz-meta"><span>❓ 12 questions</span><span>⏱ 10 min</span><span>👥 8,540 attempts</span></div>
+<div class="card-foot"><span class="rating">★ 4.6</span><a class="btn btn-sm" href="instructions.html">Start Quiz</a></div></article><article class="card quiz-card"><div><span class="badge badge-cat">Science</span> <span class="badge badge-medium">Medium</span></div>
+<h3>Physics in Everyday Life</h3><p class="muted">Test yourself with 12 hand-picked questions and see how you rank against other players.</p>
+<div class="quiz-meta"><span>❓ 12 questions</span><span>⏱ 15 min</span><span>👥 7,845 attempts</span></div>
+<div class="card-foot"><span class="rating">★ 4.6</span><a class="btn btn-sm" href="instructions.html">Start Quiz</a></div></article></div></div>
+</div></div>
+<div class="demo-note">ℹ️ Static dashboard design with sample data — progress is not really saved in this HTML/CSS-only version.</div>
+</div></section></main><footer class="site-footer"><div class="container"><div class="footer-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><img src="images/logo.svg" alt="Quizora logo">Quiz<span>ora</span></a>
+<p style="margin-top:14px">Challenge your knowledge with fun, bite-sized quizzes across science, technology, history, sports and more. Static demo built with HTML &amp; CSS only.</p></div>
+<div><h4>Explore</h4><a href="index.html">Home</a><a href="categories.html">Categories</a><a href="quizzes.html">Quizzes</a><a href="leaderboard.html">Leaderboard</a></div>
+<div><h4>Account</h4><a href="login.html">Login</a><a href="register.html">Register</a><a href="dashboard.html">Dashboard</a><a href="admin.html">Admin</a></div>
+<div><h4>Company</h4><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="instructions.html">Quiz Instructions</a><a href="result.html">Sample Result</a></div>
+</div><div class="footer-bottom">© 2026 Quizora · Static frontend demo — sample data only, no accounts are really created.</div></div></footer></body></html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Quizora</title><meta name="description" content="Quizora — a static HTML and CSS online quiz website with sample quizzes, dashboard and leaderboard.">
+<link rel="icon" href="images/logo.svg"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body><header class="site-header"><div class="container nav-wrap">
+<a class="logo" href="index.html"><img src="images/logo.svg" alt="Quizora logo">Quiz<span>ora</span></a>
+<input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+<label class="menu-btn" for="menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></label>
+<nav class="main-nav" aria-label="Main navigation"><a href="index.html" class=active>Home</a><a href="categories.html">Categories</a><a href="quizzes.html">Quizzes</a><a href="leaderboard.html">Leaderboard</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<div class="nav-actions"><label class="theme-switch"><input type="checkbox" class="theme-toggle" aria-label="Toggle dark theme"><span class="theme-label">Dark</span></label>
+<a class="btn btn-sm btn-ghost" href="login.html">Login</a><a class="btn btn-sm" href="register.html">Sign Up</a></div>
+</div></header>
+<main><section class="hero"><div class="container hero-grid">
+<div><span class="eyebrow">★ 50,000+ learners playing</span>
+<h1>Challenge Your <span class="hl">Knowledge</span></h1>
+<p class="lead">Pick a category, answer quick multiple-choice questions, and climb the leaderboard. Short quizzes, instant sample results, and a little friendly competition — all in your browser.</p>
+<div class="hero-cta"><a class="btn btn-accent" href="categories.html">▶ Start Quiz</a><a class="btn btn-ghost" href="leaderboard.html">View Leaderboard</a></div>
+<div class="hero-points"><span><b>159</b> quizzes</span><span><b>3,180</b> questions</span><span><b>8</b> categories</span><span><b>Free</b> forever</span></div></div>
+<div><img class="hero-art" src="images/hero.svg" alt="Illustration of a Quizora multiple-choice question with a sample score"></div>
+</div></section>
+<section class="section"><div class="container"><div class="section-head"><span class="eyebrow">Categories</span><h2>Popular Categories</h2><p>From code to cricket — there is a quiz for every curious mind.</p></div>
+<div class="grid-4"><a class="card cat-card" href="quizzes.html"><div class="cat-icon">💻</div><h3>Technology</h3><p>Programming, gadgets and the internet</p><p style="margin-top:10px"><b>24 quizzes</b> · 480 questions</p></a><a class="card cat-card" href="quizzes.html"><div class="cat-icon">🔬</div><h3>Science</h3><p>Physics, chemistry and biology basics</p><p style="margin-top:10px"><b>18 quizzes</b> · 360 questions</p></a><a class="card cat-card" href="quizzes.html"><div class="cat-icon">🌍</div><h3>General Knowledge</h3><p>World facts everyone should know</p><p style="margin-top:10px"><b>30 quizzes</b> · 600 questions</p></a><a class="card cat-card" href="quizzes.html"><div class="cat-icon">📜</div><h3>History</h3><p>Empires, wars and turning points</p><p style="margin-top:10px"><b>16 quizzes</b> · 320 questions</p></a><a class="card cat-card" href="quizzes.html"><div class="cat-icon">⚽</div><h3>Sports</h3><p>Cricket, football, Olympics and more</p><p style="margin-top:10px"><b>20 quizzes</b> · 400 questions</p></a><a class="card cat-card" href="quizzes.html"><div class="cat-icon">🎬</div><h3>Movies & Music</h3><p>Films, songs and pop culture</p><p style="margin-top:10px"><b>14 quizzes</b> · 280 questions</p></a><a class="card cat-card" href="quizzes.html"><div class="cat-icon">🧮</div><h3>Mathematics</h3><p>Numbers, logic and quick calculations</p><p style="margin-top:10px"><b>22 quizzes</b> · 440 questions</p></a><a class="card cat-card" href="quizzes.html"><div class="cat-icon">🗺️</div><h3>Geography</h3><p>Countries, capitals, rivers and maps</p><p style="margin-top:10px"><b>15 quizzes</b> · 300 questions</p></a></div></div></section>
+<section class="section" style="padding-top:0"><div class="container"><div class="section-head"><span class="eyebrow">Trending</span><h2>Featured Quizzes</h2><p>The most-played quizzes this week, rated by our players.</p></div>
+<div class="grid-3"><article class="card quiz-card"><div><span class="badge badge-cat">Technology</span> <span class="badge badge-easy">Easy</span></div>
+<h3>HTML & CSS Fundamentals</h3><p class="muted">Test yourself with 10 hand-picked questions and see how you rank against other players.</p>
+<div class="quiz-meta"><span>❓ 10 questions</span><span>⏱ 10 min</span><span>👥 12,480 attempts</span></div>
+<div class="card-foot"><span class="rating">★ 4.8</span><a class="btn btn-sm" href="instructions.html">Start Quiz</a></div></article><article class="card quiz-card"><div><span class="badge badge-cat">Geography</span> <span class="badge badge-medium">Medium</span></div>
+<h3>World Capitals Challenge</h3><p class="muted">Test yourself with 15 hand-picked questions and see how you rank against other players.</p>
+<div class="quiz-meta"><span>❓ 15 questions</span><span>⏱ 12 min</span><span>👥 9,210 attempts</span></div>
+<div class="card-foot"><span class="rating">★ 4.7</span><a class="btn btn-sm" href="instructions.html">Start Quiz</a></div></article><article class="card quiz-card"><div><span class="badge badge-cat">Science</span> <span class="badge badge-medium">Medium</span></div>
+<h3>Physics in Everyday Life</h3><p class="muted">Test yourself with 12 hand-picked questions and see how you rank against other players.</p>
+<div class="quiz-meta"><span>❓ 12 questions</span><span>⏱ 15 min</span><span>👥 7,845 attempts</span></div>
+<div class="card-foot"><span class="rating">★ 4.6</span><a class="btn btn-sm" href="instructions.html">Start Quiz</a></div></article><article class="card quiz-card"><div><span class="badge badge-cat">Sports</span> <span class="badge badge-easy">Easy</span></div>
+<h3>Cricket Legends Quiz</h3><p class="muted">Test yourself with 10 hand-picked questions and see how you rank against other players.</p>
+<div class="quiz-meta"><span>❓ 10 questions</span><span>⏱ 8 min</span><span>👥 15,320 attempts</span></div>
+<div class="card-foot"><span class="rating">★ 4.9</span><a class="btn btn-sm" href="instructions.html">Start Quiz</a></div></article><article class="card quiz-card"><div><span class="badge badge-cat">History</span> <span class="badge badge-hard">Hard</span></div>
+<h3>Ancient Civilizations</h3><p class="muted">Test yourself with 20 hand-picked questions and see how you rank against other players.</p>
+<div class="quiz-meta"><span>❓ 20 questions</span><span>⏱ 20 min</span><span>👥 5,430 attempts</span></div>
+<div class="card-foot"><span class="rating">★ 4.5</span><a class="btn btn-sm" href="instructions.html">Start Quiz</a></div></article><article class="card quiz-card"><div><span class="badge badge-cat">Mathematics</span> <span class="badge badge-medium">Medium</span></div>
+<h3>Mental Maths Sprint</h3><p class="muted">Test yourself with 15 hand-picked questions and see how you rank against other players.</p>
+<div class="quiz-meta"><span>❓ 15 questions</span><span>⏱ 10 min</span><span>👥 11,060 attempts</span></div>
+<div class="card-foot"><span class="rating">★ 4.7</span><a class="btn btn-sm" href="instructions.html">Start Quiz</a></div></article></div>
+<p style="text-align:center;margin-top:36px"><a class="btn" href="quizzes.html">Browse All Quizzes →</a></p></div></section>
+<section class="section" style="padding-top:0"><div class="container"><div class="section-head"><span class="eyebrow">Simple</span><h2>How It Works</h2><p>Three steps between you and the top of the leaderboard.</p></div>
+<div class="grid-3">
+<div class="card"><div class="step-num">1</div><h3>Pick a Category</h3><p class="muted">Choose from technology, science, sports, history and more, then select a quiz at your difficulty level.</p></div>
+<div class="card"><div class="step-num">2</div><h3>Answer Questions</h3><p class="muted">Race the clock through multiple-choice questions. Each correct answer earns points — speed breaks ties.</p></div>
+<div class="card"><div class="step-num">3</div><h3>See Your Result</h3><p class="muted">Get your score, review every answer with explanations, and check where you stand on the leaderboard.</p></div>
+</div></div></section>
+<section class="section" style="padding-top:0"><div class="container"><div class="stats-band">
+<div><div class="num">50,000+</div><div class="lbl">Registered Players</div></div>
+<div><div class="num">159</div><div class="lbl">Quizzes Published</div></div>
+<div><div class="num">3,180</div><div class="lbl">Questions in Bank</div></div>
+<div><div class="num">1.2M</div><div class="lbl">Quizzes Attempted</div></div>
+</div></div></section></main><footer class="site-footer"><div class="container"><div class="footer-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><img src="images/logo.svg" alt="Quizora logo">Quiz<span>ora</span></a>
+<p style="margin-top:14px">Challenge your knowledge with fun, bite-sized quizzes across science, technology, history, sports and more. Static demo built with HTML &amp; CSS only.</p></div>
+<div><h4>Explore</h4><a href="index.html">Home</a><a href="categories.html">Categories</a><a href="quizzes.html">Quizzes</a><a href="leaderboard.html">Leaderboard</a></div>
+<div><h4>Account</h4><a href="login.html">Login</a><a href="register.html">Register</a><a href="dashboard.html">Dashboard</a><a href="admin.html">Admin</a></div>
+<div><h4>Company</h4><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="instructions.html">Quiz Instructions</a><a href="result.html">Sample Result</a></div>
+</div><div class="footer-bottom">© 2026 Quizora · Static frontend demo — sample data only, no accounts are really created.</div></div></footer></body></html>
