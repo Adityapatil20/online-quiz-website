@@ -12,6 +12,25 @@
  .sidebar{position:static!important}
  .sidebar nav{display:flex;flex-wrap:wrap;gap:8px}
 }
+/* Narrow desktop: tighten nav spacing so logo, links and actions never overlap */
+@media (max-width:1150px){
+ .nav-wrap{gap:18px}
+ .main-nav{gap:16px}
+}
+/* Small screens: collapse nav into hamburger before it can crowd the logo */
+@media (max-width:960px){
+ .nav-wrap{flex-wrap:wrap;padding:12px 0;gap:14px}
+ .menu-btn{display:inline-flex;flex-direction:column;gap:5px;cursor:pointer;padding:10px;margin-left:auto}
+ .menu-btn span{width:26px;height:3px;background:var(--text);border-radius:3px;transition:.3s}
+ .main-nav{display:none;width:100%;flex-direction:column;gap:4px;order:3;margin-left:0}
+ .main-nav a{padding:12px 6px;border-bottom:1px solid var(--border)}
+ .menu-toggle:checked~.main-nav{display:flex}
+ .menu-toggle:checked~.menu-btn span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+ .menu-toggle:checked~.menu-btn span:nth-child(2){opacity:0}
+ .menu-toggle:checked~.menu-btn span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+ .nav-actions .btn{display:none}
+ .theme-switch .theme-label{display:none}
+}
 /* Mobile */
 @media (max-width:720px){
  .section{padding:48px 0}

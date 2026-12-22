@@ -14,13 +14,13 @@ img{max-width:100%}
 /* Header / nav */
 .site-header{position:sticky;top:0;z-index:50;background:var(--surface);border-bottom:1px solid var(--border);box-shadow:0 2px 14px rgba(15,23,42,.05)}
 .nav-wrap{display:flex;align-items:center;gap:28px;min-height:72px}
-.logo{display:flex;align-items:center;gap:10px;font-size:1.45rem;font-weight:800;color:var(--text)}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.45rem;font-weight:800;color:var(--text);flex:none;white-space:nowrap}
 .logo img{width:42px;height:42px}
 .logo span{color:var(--primary)}
 .main-nav{display:flex;gap:24px;margin-left:auto}
-.main-nav a{color:var(--text);font-weight:600;padding:8px 2px;border-bottom:3px solid transparent;transition:.25s}
+.main-nav a{color:var(--text);font-weight:600;padding:8px 2px;border-bottom:3px solid transparent;transition:.25s;white-space:nowrap}
 .main-nav a:hover,.main-nav a.active{color:var(--primary);border-color:var(--accent)}
-.nav-actions{display:flex;align-items:center;gap:12px}
+.nav-actions{display:flex;align-items:center;gap:12px;flex:none}
 .theme-switch{cursor:pointer;display:inline-flex;align-items:center;gap:7px;font-size:.85rem;font-weight:600;color:var(--muted)}
 .theme-toggle{appearance:none;width:46px;height:25px;border-radius:999px;background:var(--border);position:relative;cursor:pointer;transition:.25s;flex:none}
 .theme-toggle::after{content:"";position:absolute;top:3px;left:3px;width:19px;height:19px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.3);transition:.25s}
