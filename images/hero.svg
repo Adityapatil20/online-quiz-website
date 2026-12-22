@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#9333ea"/></linearGradient></defs>
+<rect x="40" y="40" width="480" height="340" rx="28" fill="#eef2ff"/><rect x="70" y="70" width="420" height="280" rx="20" fill="#ffffff"/>
+<rect x="100" y="100" width="220" height="22" rx="11" fill="url(#g)"/><rect x="100" y="140" width="340" height="14" rx="7" fill="#c7d2fe"/>
+<g font-family="Arial,sans-serif" font-size="17" fill="#334155">
+<rect x="100" y="180" width="360" height="42" rx="12" fill="#f8fafc" stroke="#e2e8f0"/><circle cx="126" cy="201" r="10" fill="none" stroke="#94a3b8" stroke-width="3"/><text x="150" y="207">HyperText Markup Language</text>
+<rect x="100" y="235" width="360" height="42" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/><circle cx="126" cy="256" r="10" fill="#6366f1"/><text x="150" y="262" font-weight="bold">Cascading Style Sheets</text>
+<rect x="100" y="290" width="360" height="42" rx="12" fill="#f8fafc" stroke="#e2e8f0"/><circle cx="126" cy="311" r="10" fill="none" stroke="#94a3b8" stroke-width="3"/><text x="150" y="317">Central Processing Unit</text></g>
+<circle cx="470" cy="70" r="42" fill="#f59e0b"/><text x="470" y="82" text-anchor="middle" font-family="Arial" font-size="34" font-weight="bold" fill="#fff">?</text>
+<circle cx="70" cy="360" r="30" fill="#22c55e"/><path d="M56 360 l10 10 l20 -22" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<rect x="380" y="365" width="130" height="34" rx="17" fill="url(#g)"/><text x="445" y="388" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#fff">Score 80%</text></svg>
